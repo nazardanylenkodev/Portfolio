@@ -4,20 +4,19 @@ export default function Projects() {
   const petProjects = [
     {
      title: "Personal Portfolio Website",
-     language: "JavaScript,",
+     language: "JavaScript",
      category: "Web Development / Portfolio",
      description: "A personal portfolio website designed to showcase my projects, certificates, educational background, and professional profile. It provides an intuitive interface for exploring my work, accessing my GitHub profile, finding contact information, and learning more about my skills and experience.",
      techStack: ["Vite", "React", "Tailwind CSS", "JavaScript"],
      githubUrl: "https://github.com/nazardanylenkodev/Portfolio",
-
-     
+    },
+    {
      title: "Internal Ops Document & Expiry Portal",
      language: "TypeScript, SQL, JavaScript",
      category: "Full-Stack / Web Development",
      description: "Full-stack internal operations portal for tracking company registration documents, permits, insurance policies, and compliance certificates with SQL-computed expiration statuses (active, expiring_soon, expired), manual and scheduled owner reminders, and a persistent alert log (expiry_alerts).",
      techStack: ["React", "TypeScript", "Vite", "Node.js", "Express", "PostgreSQL", "Docker"],
      githubUrl: "https://github.com/nazardanylenkodev/internal-ops-expiry-portal"
-    
     }
    
   ];
