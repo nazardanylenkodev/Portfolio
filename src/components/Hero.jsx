@@ -27,11 +27,11 @@ export default function Hero() {
               Nazar Danylenko 
             </h1>
             <p className="text-lg sm:text-xl font-mono text-sky-400 font-medium mb-6">
-              Future Software & DevOps Engineer
+              Software & DevOps Engineer
             </p>
 
             <p className="text-slate-400 text-base leading-relaxed max-w-2xl font-sans mb-8">
-              Student 4th year of NURE with a solid foundation in algorithms, object-oriented programming and automation. Passionate about development, high-performance computing and infrastructure solutions.
+              Student 4th year of Kharkiv National University of Radio Electronics with a solid foundation in algorithms, object-oriented programming and automation. Passionate about development, high-performance computing and infrastructure solutions.
             </p>
           </div>
 
