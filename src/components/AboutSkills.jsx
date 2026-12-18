@@ -23,7 +23,7 @@ export default function AboutSkills() {
 
           <div className="space-y-4 text-slate-400 text-sm leading-relaxed font-sans mb-8">
             <p>
-              I am a 4th-year student at KhNURE with a deep passion for system computing, automation, and engineering tasks. Since I am at the beginning of my career, my main asset is a strong foundation in fundamental disciplines (OOP, algorithms, parallel computing CUDA, databases) and the speed of learning new tools.
+              I am a 4th-year student at Kharkiv National University of Radio Electronics with a deep passion for system computing, automation, and engineering tasks. Since I am at the beginning of my career, my main asset is a strong foundation in fundamental disciplines (OOP, algorithms, parallel computing CUDA, databases) and the speed of learning new tools.
             </p>
             <p>
               I believe that honesty, responsibility, and communication are the main pillars of productive work in a team.
