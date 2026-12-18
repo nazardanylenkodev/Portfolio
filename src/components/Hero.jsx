@@ -43,7 +43,7 @@ export default function Hero() {
               <Mail className="w-4 h-4" /> Contact Me
             </a>
             <a 
-              href="/CV_Nazar_Danylenko.pdf" 
+              href="/Nazar Danylenko — Software & DevOps Engineer_.pdf" 
               download 
               className="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold transition-all flex items-center gap-2"
             >

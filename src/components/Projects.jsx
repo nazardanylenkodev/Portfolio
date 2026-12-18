@@ -18,7 +18,6 @@ export default function Projects() {
      techStack: ["React", "TypeScript", "Vite", "Node.js", "Express", "PostgreSQL", "Docker"],
      githubUrl: "https://github.com/nazardanylenkodev/internal-ops-expiry-portal"
     }
-   
   ];
 
   return (
@@ -29,7 +28,7 @@ export default function Projects() {
             <Cpu className="w-4 h-4" />
             engineering projects
           </div>
-          <h2 className="text-3xl font-bold text-slate-100">Pet Projects & Scripts</h2>
+          <h2 className="text-3xl font-bold text-slate-100">Public Projects and Scripts</h2>
         </div>
         <p className="text-slate-400 text-sm mt-2 md:mt-0 font-mono">
           Practical verification of knowledge and scripting
